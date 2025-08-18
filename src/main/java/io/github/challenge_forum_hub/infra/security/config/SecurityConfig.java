@@ -43,12 +43,19 @@ public class SecurityConfig {
     @Value("${jwt.private.key}")
     private RSAPrivateKey privateKey;
 
+    private static final String[] PUBLIC_MATCHERS = {
+            "/login/**",
+            "/v3/api-docs/**",
+            "/swagger-ui.html",
+            "/swagger-ui/**"
+    };
+
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity httpSecurity) throws Exception{
 
         return httpSecurity
                 .authorizeHttpRequests(auth ->
-                        auth.requestMatchers("/login/**").permitAll()
+                        auth.requestMatchers(PUBLIC_MATCHERS).permitAll()
                                 .anyRequest().authenticated())
                 .csrf(CsrfConfigurer::disable)
                 .headers((headers) -> headers.frameOptions(HeadersConfigurer.FrameOptionsConfig::sameOrigin))
