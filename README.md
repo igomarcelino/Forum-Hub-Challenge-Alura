@@ -129,5 +129,3 @@ Este projeto foi desenvolvido como parte do **Desafio Forum Hub**, no programa *
 Foi um tempo de muito aprendizado, e posso afirmar que muito desafiador, sobre aprender novas maneiras de criar uma aplicacao Rest com Spring-Framework.
 
 ---
-
-👉 Quer que eu já prepare também um **.gitignore atualizado** para incluir as chaves (`app.key` e `app.pub`) e evitar que você suba elas sem querer no GitHub?
