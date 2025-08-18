@@ -1,0 +1,15 @@
+meta {
+  name: DELETAR TOPICO
+  type: http
+  seq: 5
+}
+
+delete {
+  url: http://localhost:8080/topicos/3
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

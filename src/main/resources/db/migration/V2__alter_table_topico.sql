@@ -1,0 +1,2 @@
+ALTER TABLE IF EXISTS public.topic
+    ALTER COLUMN titulo TYPE  VARCHAR(255)

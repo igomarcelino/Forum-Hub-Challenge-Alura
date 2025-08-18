@@ -1,0 +1,2 @@
+ALTER TABLE IF EXISTS tbl_usuario
+    ADD roles VARCHAR(20) DEFAULT 'USER';

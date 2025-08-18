@@ -1,0 +1,24 @@
+meta {
+  name: Salvar Topico
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8080/topicos
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "titulo":"Mobile ou Desktop?",
+    "idUsuario":10,
+    "idCurso":11,
+    "mensagem":"Sera que devo optar pelo mobile? ou pelo desktop?"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

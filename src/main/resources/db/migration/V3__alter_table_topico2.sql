@@ -1,0 +1,2 @@
+ALTER TABLE IF EXISTS public.tbl_topico
+    ALTER COLUMN titulo TYPE  VARCHAR(255)
